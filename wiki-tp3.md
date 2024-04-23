@@ -1,8 +1,10 @@
 ## ¿Que es una wiki?
 es una web colaborativa, es decir que puede ser editada por varios usuarios.
 ## ¿Para que suelen utilizarse?
- para proyectos colaborativos, para compartir informacion, documentar los progresos etc.
- sirven para la documentacion de un proyecto.
+ para proyectos colaborativos, para compartir informacion, documentar los progresos etc.  
+
+ sirven para la documentacion de un proyecto.  
+
 se usan para enciclopedias como wikipedia.
 
 ## diferencias entre memoria dinamica y memoria estatica
